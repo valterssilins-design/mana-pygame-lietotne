@@ -1,1 +1,1 @@
-# mana-tkinter-lietotne
+Valters.Silins  Mans viens teikums.
