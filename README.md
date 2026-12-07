@@ -1,1 +1,1 @@
-Valters.Silins  Mans viens teikums.
+Valters.Silins 10.B  Mans viens teikums.
