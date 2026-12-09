@@ -29,7 +29,7 @@ liels_fonts = pygame.font.SysFont("Arial", 36, bold=True)
 # Skaņas ielāde
 try:
     skana = pygame.mixer.Sound("moneta.wav")
-except pygame.error:
+except:
     skana = None
 
 speletajs = pygame.Rect(280, 180, 40, 40)
