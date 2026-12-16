@@ -19,11 +19,10 @@ MERKIS = 10
 # 2. LOGA UN OBJEKTU IZVEIDE
 ekrans = pygame.display.set_mode((PLATUMS, AUGSTUMS))
 # Attēlu ielāde
-speletaja_attels = pygame.image.load("speletajs.png")
-speletaja_attels = pygame.transform.scale(speletaja_attels, (40, 40))
+speletaja_attels = pygame.image.load("Pikseļu mednieks ar šauteni.png")
+speletaja_attels = pygame.transform.scale(speletaja_attels, (80, 80))
 
-monetas_attels = pygame.image.load("moneta.png")
-monetas_attels = pygame.transform.scale(monetas_attels, (25, 25))
+# Monēta paliek dzeltenai
 pygame.display.set_caption("Monētu mednieks")
 
 pulkstenis = pygame.time.Clock()
@@ -92,7 +91,7 @@ while darbojas:
     ekrans.fill(FONA_KRASA)
 
     ekrans.blit(speletaja_attels, speletajs)
-    ekrans.blit(monetas_attels, moneta)
+    pygame.draw.ellipse(ekrans, MONETAS_KRASA, moneta)
 
     # Punktu skaits
     teksts = fonts.render(
