@@ -9,4 +9,5 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 ## MI izmantošana
  MI man palīdzēja ievietot un izveidot attēlu, ko ievietot spēlē.
 
- ## Datu drošība-mana spēle neprasa personas datus, jo man pašam nepatiktu, ja kāds prasītu manus datus.
+ ## Datu drošība
+ Mana spēle neprasa personas datus, jo man pašam nepatiktu, ja kāds prasītu manus datus.
